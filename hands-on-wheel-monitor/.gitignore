@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Generated on the Pi by setup_pi.sh (imx500-package)
+best_imx_model/network.rpk
+
+# Runtime output
+driver_safety_events.csv
+*.mp4
+screenshot_*.jpg
+
+# Datasets and training runs (kept out of the repo)
+dataset*/
+*.rar
+runs/
+hands_on_wheel_model.zip
+
+# Secrets / OS clutter
+.env
+.DS_Store
+Thumbs.db
